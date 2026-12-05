@@ -13,14 +13,13 @@ plugins {
 group = "app.template"
 
 patches {
-    // TODO: Update this section with your project details.
     about {
-        name = "UserXYZ Patches"
-        description = "Patches for apps I like"
-        source = "git@github.com:UserXYZ/morphe-patches.git"
-        author = "Awesome dev"
-        contact = "na"
-        website = "na"
+        name = "Sofascore Delay Patches"
+        description = "Delays Sofascore push notifications so they do not spoil your stream"
+        source = "git@github.com:johannes000/sofascore-morphe-patches.git"
+        author = "johannes000"
+        contact = "https://github.com/johannes000/sofascore-morphe-patches/issues"
+        website = "https://github.com/johannes000/sofascore-morphe-patches"
         license = "GPLv3"
     }
 }
