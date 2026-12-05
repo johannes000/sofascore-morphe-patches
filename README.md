@@ -19,9 +19,11 @@ Without it, Android may deliver notifications up to ~45 s later.
 ## 🩹 Patches
 
 <!-- PATCHES_START -->
+> **[v1.0.0](https://github.com/johannes000/sofascore-morphe-patches/releases/tag/v1.0.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**1 patch** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
-The patch list appears here after the first release.
-
+| # | App | Patches | Version | Package |
+|---|---|---|---|---|
+| 1 | [**Sofascore**](PATCHES.md#sofascore-comsofascoreresults) | 1 | `26.11.23` | [`com.sofascore.results`](https://play.google.com/store/apps/details?id=com.sofascore.results) |
 <!-- PATCHES_END -->
 
 ## 📜 License
